@@ -4,7 +4,6 @@ about: Opis nowego wymagania do implementacji
 title: ''
 labels: ''
 assignees: ''
-
 ---
 
 **Milestone:** [np. M0-Fundament]
