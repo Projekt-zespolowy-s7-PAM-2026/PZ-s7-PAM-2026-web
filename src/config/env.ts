@@ -11,6 +11,11 @@ function required(name: keyof ImportMetaEnv): string {
 export const env = {
   appName: required('VITE_APP_NAME'),
   apiUrl: required('VITE_API_URL'),
+  authLoginPath: import.meta.env.VITE_AUTH_LOGIN_PATH ?? '/auth/login',
+  adminRoles: (import.meta.env.VITE_ADMIN_ROLES ?? 'ADMIN')
+    .split(',')
+    .map((role) => role.trim())
+    .filter(Boolean),
   mode: import.meta.env.MODE,
   isDev: import.meta.env.DEV,
   isProd: import.meta.env.PROD,
